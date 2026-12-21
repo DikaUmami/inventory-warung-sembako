@@ -4,3 +4,6 @@ __pycache__/
 config.py
 .idea/
 .vscode/
+build/
+dist/
+*.spec

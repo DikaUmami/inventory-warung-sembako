@@ -3,7 +3,9 @@
 Disusun oleh: **Dika Umami** | Teknik Informatika — STITEK Bontang
 
 ## Tampilan Aplikasi
+
 | Login | Dashboard | Laporan |
+| :---: | :---: | :---: |
 | ![Login](docs/capture/login.png) | ![Dashboard](docs/capture/dashboard.png) | ![Laporan](docs/capture/laporan.png) |
 
 Aplikasi desktop manajemen inventori untuk **Warung Sembako** berbasis **Python (Tkinter)** dan **MariaDB/MySQL** dengan antarmuka modern bertema Calm & Airy.
